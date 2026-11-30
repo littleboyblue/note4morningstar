@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg72d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <marker id="arrow72" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="420" rx="12" fill="url(#bg72d)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">从「模型公司」到「交付公司」</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">五条调整线，方向一致：把能力变成可交付的产品</text>
+
+  <text x="180" y="84" text-anchor="middle" fill="#64748b" font-size="11" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">旧公式</text>
+  <text x="620" y="84" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">新公式</text>
+
+  <!-- row 1 -->
+  <rect x="40" y="100" width="280" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="180" y="123" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">卖权重、卖 API</text>
+  <line x1="336" y1="118" x2="462" y2="118" stroke="#34d399" stroke-width="1.6" marker-end="url(#arrow72)"/>
+  <rect x="480" y="100" width="280" height="36" rx="6" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="620" y="123" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">卖 harness、卖交付</text>
+
+  <!-- row 2 -->
+  <rect x="40" y="153" width="280" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="180" y="176" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">拼参数、拼榜单</text>
+  <line x1="336" y1="171" x2="462" y2="171" stroke="#34d399" stroke-width="1.6" marker-end="url(#arrow72)"/>
+  <rect x="480" y="153" width="280" height="36" rx="6" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="620" y="176" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">拼单位任务成本</text>
+
+  <!-- row 3 -->
+  <rect x="40" y="206" width="280" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="180" y="229" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">免费换调用量</text>
+  <line x1="336" y1="224" x2="462" y2="224" stroke="#34d399" stroke-width="1.6" marker-end="url(#arrow72)"/>
+  <rect x="480" y="206" width="280" height="36" rx="6" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="620" y="229" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">分层额度、按任务计费</text>
+
+  <!-- row 4 -->
+  <rect x="40" y="259" width="280" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="180" y="282" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">英伟达单栈</text>
+  <line x1="336" y1="277" x2="462" y2="277" stroke="#34d399" stroke-width="1.6" marker-end="url(#arrow72)"/>
+  <rect x="480" y="259" width="280" height="36" rx="6" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="620" y="282" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">多芯片 Day0 + 超节点</text>
+
+  <!-- row 5 -->
+  <rect x="40" y="312" width="280" height="36" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="180" y="335" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">开源即生态</text>
+  <line x1="336" y1="330" x2="462" y2="330" stroke="#34d399" stroke-width="1.6" marker-end="url(#arrow72)"/>
+  <rect x="480" y="312" width="280" height="36" rx="6" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="620" y="335" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">开源分层、托管收费</text>
+
+  <text x="40" y="382" fill="#cbd5e1" font-size="10" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">模型是租来的，交付能力是自己的；越靠近用户的那一层，越难被商品化。</text>
+  <text x="40" y="404" fill="#64748b" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">注：五条线不是替代关系，而是同时发生；不同厂商的节奏和侧重点不同。</text>
+</svg>

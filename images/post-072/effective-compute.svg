@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg72b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="res72" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#db2777"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="12" fill="url(#bg72b)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">名义算力 ≠ 有效算力</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">四个乘数，任何一项掉队，结果都会明显缩水（数字为示意）</text>
+
+  <!-- row 1 -->
+  <text x="24" y="112" fill="#e2e8f0" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">名义算力</text>
+  <text x="24" y="129" fill="#38bdf8" font-size="11" font-family="system-ui, sans-serif">100%</text>
+  <rect x="170" y="98" width="460" height="32" rx="5" fill="#38bdf8" opacity="0.88"/>
+  <text x="642" y="118" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">基准：所有卡都算进来</text>
+
+  <!-- row 2 -->
+  <text x="24" y="174" fill="#e2e8f0" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">实际利用率</text>
+  <text x="24" y="191" fill="#22d3ee" font-size="11" font-family="system-ui, sans-serif">70%</text>
+  <rect x="170" y="160" width="322" height="32" rx="5" fill="#22d3ee" opacity="0.82"/>
+  <text x="504" y="180" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">−30% 闲置、排队、峰谷错配</text>
+
+  <!-- row 3 -->
+  <text x="24" y="236" fill="#e2e8f0" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">芯片适配率</text>
+  <text x="24" y="253" fill="#34d399" font-size="11" font-family="system-ui, sans-serif">80%</text>
+  <rect x="170" y="222" width="258" height="32" rx="5" fill="#34d399" opacity="0.82"/>
+  <text x="440" y="242" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">−20% 算子不覆盖、迁移损耗</text>
+
+  <!-- row 4 -->
+  <text x="24" y="298" fill="#e2e8f0" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">模型效率</text>
+  <text x="24" y="315" fill="#fbbf24" font-size="11" font-family="system-ui, sans-serif">70%</text>
+  <rect x="170" y="284" width="181" height="32" rx="5" fill="#fbbf24" opacity="0.85"/>
+  <text x="363" y="304" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">−30% 上下文、重试、批处理</text>
+
+  <!-- multipliers -->
+  <text x="150" y="149" text-anchor="middle" fill="#64748b" font-size="12" font-family="system-ui, sans-serif">×</text>
+  <text x="150" y="211" text-anchor="middle" fill="#64748b" font-size="12" font-family="system-ui, sans-serif">×</text>
+  <text x="150" y="273" text-anchor="middle" fill="#64748b" font-size="12" font-family="system-ui, sans-serif">×</text>
+
+  <!-- result -->
+  <rect x="170" y="336" width="460" height="42" rx="6" fill="url(#res72)" opacity="0.16" stroke="#f472b6" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="190" y="356" fill="#f9a8d4" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">有效算力 ≈ 39%</text>
+  <text x="190" y="371" fill="#cbd5e1" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">名义算力里，有六成消失在了乘数里；这就是「总量过剩、有效供给短缺」的来源。</text>
+
+  <text x="90" y="402" fill="#64748b" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">注：数字仅作示意，用来说明乘法关系，不是行业基准；不同厂商、不同模型的实际乘数会差很多。</text>
+</svg>

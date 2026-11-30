@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg72a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="cap72" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="12" fill="url(#bg72a)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">四条曲线，第一次同时被看见</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">能力还在涨，另外三条没有跟上；纵轴为相对水平，量纲不同</text>
+
+  <!-- 2026.10-11 band -->
+  <rect x="610" y="80" width="100" height="250" fill="#f472b6" opacity="0.055"/>
+  <text x="660" y="96" text-anchor="middle" fill="#f9a8d4" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2026.10–11</text>
+
+  <!-- axes -->
+  <line x1="90" y1="330" x2="740" y2="330" stroke="#334155" stroke-width="1"/>
+  <line x1="90" y1="80" x2="90" y2="330" stroke="#334155" stroke-width="1"/>
+
+  <!-- capability -->
+  <path d="M100,295 C180,270 240,232 330,196 C420,161 500,136 590,123 C640,117 690,113 720,111"
+        fill="none" stroke="url(#cap72)" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- effective compute -->
+  <path d="M100,272 C200,246 300,216 420,199 C520,185 600,183 660,191 C690,195 710,199 720,203"
+        fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- reliability -->
+  <polyline points="100,240 150,232 200,244 250,228 300,238 350,226 400,236 450,224 500,240 550,230 600,248 630,268 660,238 690,252 720,246"
+            fill="none" stroke="#f472b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- unit economics -->
+  <path d="M100,175 C200,196 300,221 420,251 C520,276 620,297 720,306"
+        fill="none" stroke="#f87171" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- end labels -->
+  <circle cx="724" cy="111" r="3.2" fill="#7dd3fc"/>
+  <text x="736" y="114" fill="#7dd3fc" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">能力</text>
+
+  <circle cx="724" cy="203" r="3.2" fill="#fbbf24"/>
+  <text x="736" y="206" fill="#fbbf24" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">算力</text>
+
+  <circle cx="724" cy="246" r="3.2" fill="#f472b6"/>
+  <text x="736" y="249" fill="#f472b6" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">可靠性</text>
+
+  <circle cx="724" cy="306" r="3.2" fill="#f87171"/>
+  <text x="736" y="309" fill="#f87171" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">经济性</text>
+
+  <!-- annotations -->
+  <text x="330" y="160" fill="#7dd3fc" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">斜率在变小</text>
+  <line x1="332" y1="166" x2="352" y2="184" stroke="#38bdf8" stroke-width="1" opacity="0.6"/>
+
+  <text x="420" y="238" fill="#f9a8d4" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">限额、重连集中出现</text>
+
+  <!-- x labels -->
+  <text x="110" y="350" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2024</text>
+  <text x="320" y="350" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2025</text>
+  <text x="640" y="350" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2026 秋</text>
+
+  <text x="90" y="372" fill="#cbd5e1" font-size="10" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">能力决定上限；算力、可靠性、单位经济，决定用户实际拿到的东西。</text>
+  <text x="90" y="396" fill="#64748b" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">注：四条曲线量纲不同，纵轴只表示相对方向，不代表可比的绝对数值。</text>
+</svg>
