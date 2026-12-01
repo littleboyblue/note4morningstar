@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <defs>
+    <linearGradient id="bg73a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="460" rx="12" fill="url(#bg73a)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">三种刹车，不是同一件事</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">同一天发生，但踩的对象、成本和可验证性完全不同</text>
+
+  <!-- card 1 -->
+  <rect x="36" y="82" width="236" height="300" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="36" y="82" width="236" height="4" rx="2" fill="#38bdf8"/>
+  <circle cx="62" cy="114" r="12" fill="#38bdf8" opacity="0.16"/>
+  <text x="62" y="118" text-anchor="middle" fill="#7dd3fc" font-size="9" font-weight="700" font-family="system-ui, sans-serif">01</text>
+  <text x="84" y="118" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">训练刹车</text>
+  <text x="50" y="150" fill="#7dd3fc" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Anthropic</text>
+  <text x="50" y="178" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">下一代预训练</text>
+  <text x="50" y="196" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">11 月 → 明年 1 月</text>
+  <text x="50" y="214" fill="#cbd5e1" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">至少 6 周</text>
+  <text x="50" y="232" fill="#cbd5e1" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">不达标就继续延</text>
+  <line x1="50" y1="248" x2="258" y2="248" stroke="#334155" stroke-width="1"/>
+  <text x="50" y="270" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本</text>
+  <text x="86" y="270" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">自己承担</text>
+  <text x="50" y="290" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">可验证</text>
+  <text x="100" y="290" fill="#fbbf24" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">中</text>
+  <text x="50" y="320" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">先把权重与对齐做稳</text>
+  <text x="50" y="337" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">再谈发布</text>
+
+  <!-- card 2 -->
+  <rect x="282" y="82" width="236" height="300" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="282" y="82" width="236" height="4" rx="2" fill="#fbbf24"/>
+  <circle cx="308" cy="114" r="12" fill="#fbbf24" opacity="0.16"/>
+  <text x="308" y="118" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700" font-family="system-ui, sans-serif">02</text>
+  <text x="330" y="118" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">发布刹车</text>
+  <text x="296" y="150" fill="#fbbf24" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">OpenAI</text>
+  <text x="296" y="178" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.1 Astra 取消</text>
+  <text x="296" y="196" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.2 Astra 重发</text>
+  <text x="296" y="214" fill="#cbd5e1" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">最强模型可能不公开</text>
+  <line x1="296" y1="248" x2="504" y2="248" stroke="#334155" stroke-width="1"/>
+  <text x="296" y="270" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本</text>
+  <text x="332" y="270" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">自己 + 用户</text>
+  <text x="296" y="290" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">可验证</text>
+  <text x="346" y="290" fill="#fbbf24" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">中</text>
+  <text x="296" y="320" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">先证明可控</text>
+  <text x="296" y="337" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">再决定发不发</text>
+
+  <!-- card 3 -->
+  <rect x="528" y="82" width="236" height="300" rx="9" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="528" y="82" width="236" height="4" rx="2" fill="#34d399"/>
+  <circle cx="554" cy="114" r="12" fill="#34d399" opacity="0.16"/>
+  <text x="554" y="118" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="700" font-family="system-ui, sans-serif">03</text>
+  <text x="576" y="118" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">规则刹车</text>
+  <text x="542" y="150" fill="#6ee7b7" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">两家</text>
+  <text x="542" y="178" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">动态能力上限</text>
+  <text x="542" y="196" fill="#e2e8f0" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">五项立法原则</text>
+  <text x="542" y="214" fill="#cbd5e1" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">共同指标与审计</text>
+  <text x="542" y="232" fill="#cbd5e1" font-size="10.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">14 天等待期</text>
+  <line x1="542" y1="248" x2="750" y2="248" stroke="#334155" stroke-width="1"/>
+  <text x="542" y="270" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本</text>
+  <text x="578" y="270" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">全行业</text>
+  <text x="542" y="290" fill="#64748b" font-size="8.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">可验证</text>
+  <text x="592" y="290" fill="#f87171" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">低</text>
+  <text x="542" y="320" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">把「我慢」写成</text>
+  <text x="542" y="337" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">「大家一起慢」</text>
+
+  <text x="36" y="410" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">一个踩自己的油门，一个踩大家的规则；一个付现价，一个谈批发价。</text>
+  <text x="36" y="434" fill="#64748b" font-size="8.8" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">截至 11 月 25 日，三种方案都没有第二家头部实验室公开同意。</text>
+</svg>

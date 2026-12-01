@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg73b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="12" fill="url(#bg73b)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">四个力量，同时到位</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">单看每一条都不新鲜；叠在一起，才让「刹车」变成策略</text>
+
+  <!-- Q1 -->
+  <rect x="50" y="84" width="340" height="120" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.38"/>
+  <rect x="50" y="84" width="340" height="3" rx="1.5" fill="#38bdf8"/>
+  <text x="66" y="108" fill="#7dd3fc" font-size="9.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">能力</text>
+  <text x="66" y="132" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">从「会说」到「会做」</text>
+  <text x="66" y="158" fill="#cbd5e1" font-size="9.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Agent 能调工具、能执行、能自我改进</text>
+  <text x="66" y="177" fill="#94a3b8" font-size="9.1" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">风险从内容风险，变成行动风险</text>
+
+  <!-- Q2 -->
+  <rect x="410" y="84" width="340" height="120" rx="8" fill="#1e293b" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.38"/>
+  <rect x="410" y="84" width="340" height="3" rx="1.5" fill="#fbbf24"/>
+  <text x="426" y="108" fill="#fbbf24" font-size="9.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">评测</text>
+  <text x="426" y="132" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">从「跑分」到「可控」</text>
+  <text x="426" y="158" fill="#cbd5e1" font-size="9.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.1 对齐退化；1.8 万个安全问题</text>
+  <text x="426" y="177" fill="#94a3b8" font-size="9.1" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">瓶颈从训练能力，变成安全证明</text>
+
+  <!-- Q3 -->
+  <rect x="50" y="218" width="340" height="120" rx="8" fill="#1e293b" stroke="#f472b6" stroke-width="1" stroke-opacity="0.38"/>
+  <rect x="50" y="218" width="340" height="3" rx="1.5" fill="#f472b6"/>
+  <text x="66" y="242" fill="#f9a8d4" font-size="9.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">竞争</text>
+  <text x="66" y="266" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">单边减速不划算</text>
+  <text x="66" y="292" fill="#cbd5e1" font-size="9.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">前沿差距只有几个月，六周是很大的代价</text>
+  <text x="66" y="311" fill="#94a3b8" font-size="9.1" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">没有共同规则，谁先停谁吃亏</text>
+
+  <!-- Q4 -->
+  <rect x="410" y="218" width="340" height="120" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.38"/>
+  <rect x="410" y="218" width="340" height="3" rx="1.5" fill="#34d399"/>
+  <text x="426" y="242" fill="#6ee7b7" font-size="9.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">资本</text>
+  <text x="426" y="266" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">IPO 与算力账单</text>
+  <text x="426" y="292" fill="#cbd5e1" font-size="9.3" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Anthropic 上市 11 天；OpenAI 在 IPO 路上</text>
+  <text x="426" y="311" fill="#94a3b8" font-size="9.1" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">市场开始奖励纪律，而不只是速度</text>
+
+  <text x="50" y="372" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">四个力量叠在一起，刹车才从「姿态」变成「策略」。</text>
+  <text x="50" y="396" fill="#64748b" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">注：四类力量共同作用，不是单一原因；排列顺序不代表重要性。</text>
+</svg>

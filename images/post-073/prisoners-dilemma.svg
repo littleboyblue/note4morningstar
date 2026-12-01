@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg73c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" rx="12" fill="url(#bg73c)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="16" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">为什么「我不敢先停」</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">单边刹车是纯亏损，集体刹车才是安全</text>
+
+  <!-- headers -->
+  <text x="310" y="80" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">别人刹车</text>
+  <text x="570" y="80" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">别人不刹车</text>
+  <text x="150" y="148" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">你刹车</text>
+  <text x="150" y="263" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">你不刹车</text>
+
+  <!-- Q1: both brake -->
+  <rect x="180" y="90" width="260" height="115" rx="7" fill="#34d399" opacity="0.1" stroke="#34d399" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="200" y="125" fill="#6ee7b7" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">都安全，但都少赚</text>
+  <text x="200" y="150" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">最稳，却最难自发达到</text>
+  <text x="200" y="168" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">需要法律或行业标准</text>
+
+  <!-- Q2: you brake, others don't -->
+  <rect x="440" y="90" width="260" height="115" rx="7" fill="#f87171" opacity="0.09" stroke="#f87171" stroke-width="1" stroke-opacity="0.42"/>
+  <text x="460" y="125" fill="#fca5a5" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">你失去领先</text>
+  <text x="460" y="150" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">别人拿走市场</text>
+  <text x="460" y="168" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">单边刹车 = 纯亏损</text>
+
+  <!-- Q3: you don't brake, others do -->
+  <rect x="180" y="205" width="260" height="115" rx="7" fill="#fbbf24" opacity="0.09" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.42"/>
+  <text x="200" y="240" fill="#fbbf24" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">你短期获利</text>
+  <text x="200" y="265" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">但事故与监管风险上升</text>
+  <text x="200" y="283" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">一次事故，全行业买单</text>
+
+  <!-- Q4: neither brakes -->
+  <rect x="440" y="205" width="260" height="115" rx="7" fill="#f87171" opacity="0.12" stroke="#f87171" stroke-width="1.4" stroke-opacity="0.6"/>
+  <text x="460" y="240" fill="#fca5a5" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">竞赛失控</text>
+  <text x="460" y="265" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">事故概率上升</text>
+  <text x="460" y="283" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">纳什均衡落在这里</text>
+  <rect x="596" y="212" width="86" height="18" rx="9" fill="#f87171" opacity="0.14"/>
+  <text x="639" y="224" text-anchor="middle" fill="#fca5a5" font-size="8.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">纳什均衡</text>
+
+  <text x="70" y="360" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">谁都不愿意先停，所以两家都在要「法律」和「共同上限」。</text>
+  <text x="70" y="385" fill="#94a3b8" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">把单边成本，变成集体成本；把「我慢」变成「大家都慢」。</text>
+  <text x="70" y="407" fill="#64748b" font-size="8.8" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">示意图；现实博弈还有重复博弈、联盟、监管与地缘因素。</text>
+</svg>
