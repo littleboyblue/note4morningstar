@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <defs>
+    <linearGradient id="bg74a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="440" rx="12" fill="url(#bg74a)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">发现变快了，迁移没有</text>
+  <text x="400" y="57" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2026 年 12 月：一场没有公开论文的密码学事件</text>
+
+  <!-- column 1 -->
+  <rect x="34" y="84" width="216" height="252" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="34" y="84" width="216" height="4" rx="2" fill="#38bdf8"/>
+  <circle cx="56" cy="116" r="12" fill="#38bdf8" opacity="0.16"/>
+  <text x="56" y="120" text-anchor="middle" fill="#7dd3fc" font-size="9" font-weight="700" font-family="system-ui, sans-serif">01</text>
+  <text x="78" y="121" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">发现</text>
+  <text x="48" y="158" fill="#e2e8f0" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Claude Mythos 预览版</text>
+  <text x="48" y="180" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">60 小时 / 10 万美元</text>
+  <text x="48" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">HAWK：2^64 → 2^38</text>
+  <text x="48" y="224" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">7 轮 AES：快 200–800×</text>
+  <line x1="48" y1="242" x2="236" y2="242" stroke="#334155" stroke-width="1"/>
+  <text x="48" y="264" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">模型把「找裂缝」</text>
+  <text x="48" y="282" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">变成可批量执行的研发</text>
+  <text x="48" y="306" fill="#64748b" font-size="8.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">验证仍然靠人</text>
+
+  <!-- column 2 -->
+  <rect x="292" y="84" width="216" height="252" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="292" y="84" width="216" height="4" rx="2" fill="#fbbf24"/>
+  <circle cx="314" cy="116" r="12" fill="#fbbf24" opacity="0.16"/>
+  <text x="314" y="120" text-anchor="middle" fill="#fbbf24" font-size="9" font-weight="700" font-family="system-ui, sans-serif">02</text>
+  <text x="336" y="121" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">披露</text>
+  <text x="306" y="158" fill="#e2e8f0" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">12.02 美国政府联合声明</text>
+  <text x="306" y="180" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">12.05 OpenAI + Anthropic</text>
+  <text x="306" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">算法、方法、时间线不公开</text>
+  <text x="306" y="224" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">12.08 Anthropic 使用政策</text>
+  <line x1="306" y1="242" x2="494" y2="242" stroke="#334155" stroke-width="1"/>
+  <text x="306" y="264" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">发现被锁进保险柜</text>
+  <text x="306" y="282" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">迁移被推上前台</text>
+  <text x="306" y="306" fill="#64748b" font-size="8.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">外界无法复现</text>
+
+  <!-- column 3 -->
+  <rect x="550" y="84" width="216" height="252" rx="9" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="550" y="84" width="216" height="4" rx="2" fill="#34d399"/>
+  <circle cx="572" cy="116" r="12" fill="#34d399" opacity="0.16"/>
+  <text x="572" y="120" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="700" font-family="system-ui, sans-serif">03</text>
+  <text x="594" y="121" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">迁移</text>
+  <text x="564" y="158" fill="#e2e8f0" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">A/O：2027 年上半年</text>
+  <text x="564" y="180" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Chrome/Edge：2027-03-15</text>
+  <text x="564" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Cloudflare：2027 年底</text>
+  <text x="564" y="224" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">PQC：ML-KEM / ML-DSA</text>
+  <line x1="564" y1="242" x2="752" y2="242" stroke="#334155" stroke-width="1"/>
+  <text x="564" y="264" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">真正的截止日期</text>
+  <text x="564" y="282" fill="#94a3b8" font-size="9" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">不在论文里</text>
+  <text x="564" y="306" fill="#64748b" font-size="8.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">证书和信任根最慢</text>
+
+  <!-- arrows -->
+  <path d="M254 210 H280" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="280,205 290,210 280,215" fill="#475569"/>
+  <path d="M512 210 H538" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="538,205 548,210 538,215" fill="#475569"/>
+
+  <text x="400" y="382" text-anchor="middle" fill="#cbd5e1" font-size="10.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">真正的风险不是某条曲线今天被攻破，而是「数学假设可以稳定二十年」这个前提失效了。</text>
+  <text x="400" y="410" text-anchor="middle" fill="#64748b" font-size="8.6" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">截至 2026-12-11 的公开信息；细节未公开，部分时间点来自媒体披露。</text>
+</svg>

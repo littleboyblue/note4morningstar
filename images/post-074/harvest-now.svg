@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg74c" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="400" rx="12" fill="url(#bg74c)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">为什么「不是立即威胁」还要现在搬</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">因为密文可以今天被抄走，明天再解</text>
+
+  <!-- box 1 -->
+  <rect x="36" y="88" width="210" height="214" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="36" y="88" width="210" height="4" rx="2" fill="#38bdf8"/>
+  <text x="52" y="116" fill="#7dd3fc" font-size="10.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">今天 · 2026</text>
+  <text x="52" y="142" fill="#e2e8f0" font-size="15" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">先抄走</text>
+  <text x="52" y="178" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">TLS 流量、备份、证书</text>
+  <text x="52" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">签名与长期机密</text>
+  <text x="52" y="226" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">攻击者不急着解密</text>
+  <text x="52" y="266" fill="#64748b" font-size="8.6" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本最低的一步</text>
+
+  <!-- box 2 -->
+  <rect x="295" y="88" width="210" height="214" rx="9" fill="#1e293b" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="295" y="88" width="210" height="4" rx="2" fill="#fbbf24"/>
+  <text x="311" y="116" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">未来 2–3 年</text>
+  <text x="311" y="142" fill="#e2e8f0" font-size="15" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">先迁移</text>
+  <text x="311" y="178" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">PQC / 混合密钥交换</text>
+  <text x="311" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">新证书链与信任根</text>
+  <text x="311" y="226" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">A/O、Cloudflare、浏览器</text>
+  <text x="311" y="266" fill="#64748b" font-size="8.6" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本最高的一步</text>
+
+  <!-- box 3 -->
+  <rect x="554" y="88" width="210" height="214" rx="9" fill="#1e293b" stroke="#f87171" stroke-width="1" stroke-opacity="0.4"/>
+  <rect x="554" y="88" width="210" height="4" rx="2" fill="#f87171"/>
+  <text x="570" y="116" fill="#fca5a5" font-size="10.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">更远的某天</text>
+  <text x="570" y="142" fill="#e2e8f0" font-size="15" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">再解密</text>
+  <text x="570" y="178" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">量子计算机</text>
+  <text x="570" y="202" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">或下一代 AI 密码分析</text>
+  <text x="570" y="226" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">今天抄走的，明天打开</text>
+  <text x="570" y="266" fill="#64748b" font-size="8.6" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">不需要今天就做到</text>
+
+  <!-- arrows -->
+  <path d="M250 196 H281" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="281,191 291,196 281,201" fill="#475569"/>
+  <path d="M509 196 H540" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="540,191 550,196 540,201" fill="#475569"/>
+
+  <!-- bracket -->
+  <path d="M40 330 H760" stroke="#475569" stroke-width="1.2"/>
+  <path d="M40 324 V336" stroke="#475569" stroke-width="1.2"/>
+  <path d="M760 324 V336" stroke="#475569" stroke-width="1.2"/>
+  <text x="400" y="354" text-anchor="middle" fill="#cbd5e1" font-size="10.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">一份要保密 10 年的数据，今天就已经在风险窗口里。</text>
+  <text x="400" y="380" text-anchor="middle" fill="#64748b" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Harvest now, decrypt later：先存后解，是密码学里最便宜的攻击。</text>
+</svg>
