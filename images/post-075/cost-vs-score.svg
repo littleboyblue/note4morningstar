@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg75b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="400" rx="12" fill="url(#bg75b)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">同样的分数，十分之一的价钱</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Terminal-Bench 4.1（智能体编程）：纵轴得分，横轴单任务成本（美元）· OpenAI 官方口径</text>
+
+  <!-- y gridlines: 60% y=300, 62% y=254, 64% y=208, 66% y=162, 68% y=116 -->
+  <path d="M90 300 H740" stroke="#334155" stroke-width="1"/>
+  <path d="M90 254 H740" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M90 208 H740" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M90 162 H740" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M90 116 H740" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <text x="82" y="304" text-anchor="end" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">60%</text>
+  <text x="82" y="258" text-anchor="end" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">62%</text>
+  <text x="82" y="212" text-anchor="end" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">64%</text>
+  <text x="82" y="166" text-anchor="end" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">66%</text>
+  <text x="82" y="120" text-anchor="end" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">68%</text>
+
+  <!-- x gridlines: $0 x=90, $10 x=200, $20 x=310, $30 x=420, $40 x=530, $50 x=640 -->
+  <path d="M90 90 V320" stroke="#334155" stroke-width="1"/>
+  <path d="M200 90 V320" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M310 90 V320" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M420 90 V320" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M530 90 V320" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <path d="M640 90 V320" stroke="#334155" stroke-width="0.6" stroke-opacity="0.6"/>
+  <text x="90" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$0</text>
+  <text x="200" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$10</text>
+  <text x="310" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$20</text>
+  <text x="420" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$30</text>
+  <text x="530" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$40</text>
+  <text x="640" y="342" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">$50</text>
+
+  <!-- annotation: Astra -> Fable -->
+  <path d="M156 132 H630" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <path d="M630 132 V155" stroke="#fbbf24" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <polygon points="625,155 630,163 635,155" fill="#fbbf24"/>
+  <text x="390" y="122" text-anchor="middle" fill="#fbbf24" font-size="10.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">分数更高，成本约 1/10</text>
+
+  <!-- points -->
+  <!-- Astra (4.40, 67.3) -->
+  <circle cx="138" cy="132" r="9" fill="#38bdf8"/>
+  <text x="138" y="106" text-anchor="middle" fill="#7dd3fc" font-size="10.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.3 Astra</text>
+  <text x="138" y="156" text-anchor="middle" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">67.3% · $4.40</text>
+
+  <!-- Gemini Neon (5.82, 61.2) -->
+  <circle cx="154" cy="272" r="7" fill="#34d399"/>
+  <text x="180" y="262" fill="#6ee7b7" font-size="10" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Gemini 4 Neon</text>
+  <text x="180" y="282" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">61.2% · $5.82</text>
+
+  <!-- Opus 5.5 (14.30, 65.8) -->
+  <circle cx="247" cy="166" r="7" fill="#a78bfa"/>
+  <text x="247" y="140" text-anchor="middle" fill="#c4b5fd" font-size="10" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Claude Opus 5.5</text>
+  <text x="247" y="192" text-anchor="middle" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">65.8% · $14.30</text>
+
+  <!-- Fable 5.2 (49.98, 65.8) -->
+  <circle cx="640" cy="166" r="7" fill="#f87171"/>
+  <text x="668" y="156" fill="#fca5a5" font-size="10" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Claude Fable 5.2</text>
+  <text x="668" y="176" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">65.8% · $49.98</text>
+
+  <path d="M90 368 H740" stroke="#475569" stroke-width="1"/>
+  <text x="400" y="390" text-anchor="middle" fill="#cbd5e1" font-size="10.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成本差约 11 倍，不是「聪明 11 倍」，是「性价比 11 倍」。</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <defs>
+    <linearGradient id="bg75a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="300" rx="12" fill="url(#bg75a)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">旗舰的发布间隔，从「半年」到「24 天」</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2026 年 OpenAI Astra 系列发布节奏</text>
+
+  <!-- timeline -->
+  <path d="M80 170 H720" stroke="#475569" stroke-width="1.5"/>
+
+  <!-- node 1: GPT-6 Astra -->
+  <circle cx="150" cy="170" r="7" fill="#38bdf8"/>
+  <text x="150" y="140" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">2026 年 9 月</text>
+  <text x="150" y="204" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6 Astra</text>
+  <text x="150" y="226" text-anchor="middle" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Astra 系列首发</text>
+
+  <!-- node 2: GPT-6.2 -->
+  <circle cx="420" cy="170" r="7" fill="#94a3b8"/>
+  <text x="420" y="140" text-anchor="middle" fill="#cbd5e1" font-size="11" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">11 月 17 日</text>
+  <text x="420" y="204" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.2 Astra 与 Sol</text>
+  <text x="420" y="226" text-anchor="middle" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">媒体与用户反馈「反响平淡」</text>
+
+  <!-- node 3: GPT-6.3 -->
+  <circle cx="660" cy="170" r="9" fill="#fbbf24"/>
+  <circle cx="660" cy="170" r="14" fill="none" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.5"/>
+  <text x="660" y="140" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">12 月 11 日</text>
+  <text x="660" y="204" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">GPT-6.3 Astra</text>
+  <text x="660" y="226" text-anchor="middle" fill="#cbd5e1" font-size="9.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">成立 11 周年 · 额度升至 3 倍</text>
+
+  <!-- interval labels -->
+  <text x="285" y="152" text-anchor="middle" fill="#64748b" font-size="10" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">约 2 个月</text>
+  <text x="540" y="152" text-anchor="middle" fill="#fbbf24" font-size="11.5" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">24 天</text>
+
+  <!-- bottom note -->
+  <path d="M80 252 H720" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="276" text-anchor="middle" fill="#cbd5e1" font-size="10.2" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">OpenAI 否认 6.3 是「赶工」——但当对手以月为单位更新，以年为单位更新就是风险。</text>
+</svg>
