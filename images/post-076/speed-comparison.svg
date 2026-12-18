@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300">
+  <defs>
+    <linearGradient id="bg76a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="300" rx="12" fill="url(#bg76a)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">同一个基准，人类要 96 分钟，Skydive 只要 2 分钟</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">OSWorld 2.1 单任务平均耗时（OpenAI 官方口径，线性比例绘制）</text>
+
+  <!-- row 1: human -->
+  <text x="160" y="105" text-anchor="end" fill="#cbd5e1" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">人类中位数</text>
+  <rect x="170" y="86" width="600" height="28" rx="4" fill="#475569"/>
+  <text x="760" y="105" text-anchor="end" fill="#e2e8f0" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">约 96 分钟（1.6 小时）</text>
+
+  <!-- row 2: old computer use -->
+  <text x="160" y="165" text-anchor="end" fill="#cbd5e1" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">旧版 computer use</text>
+  <rect x="170" y="146" width="69" height="28" rx="4" fill="#38bdf8"/>
+  <text x="249" y="165" fill="#7dd3fc" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">11 分钟</text>
+
+  <!-- row 3: Skydive -->
+  <text x="160" y="225" text-anchor="end" fill="#cbd5e1" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">Skydive</text>
+  <rect x="170" y="206" width="13" height="28" rx="3" fill="#fbbf24"/>
+  <text x="193" y="225" fill="#fbbf24" font-size="12" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">约 2 分钟 ≈ 人类中位数速度的 48 倍</text>
+
+  <text x="400" y="272" text-anchor="middle" fill="#64748b" font-size="9.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">注意：准确率与旧版基本持平——缩短的是时间，不是「会不会做」。Skydive 的短条只有 13 像素宽，这就是真实的速度差距。</text>
+</svg>
