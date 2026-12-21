@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg77b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="400" rx="12" fill="url(#bg77b)"/>
+  <text x="400" y="36" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">推迟决策矩阵：这活儿该不该等下一代模型？</text>
+  <text x="400" y="58" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">本文判断：推迟的价值取决于两个维度——未来模型的接管程度，与这件事能沉淀的上下文</text>
+
+  <!-- quadrant fills -->
+  <rect x="132" y="92" width="308" height="128" rx="8" fill="#4ade80" opacity="0.06"/>
+  <rect x="444" y="92" width="309" height="128" rx="8" fill="#38bdf8" opacity="0.06"/>
+  <rect x="132" y="224" width="308" height="129" rx="8" fill="#f87171" opacity="0.06"/>
+  <rect x="444" y="224" width="309" height="129" rx="8" fill="#fbbf24" opacity="0.06"/>
+
+  <!-- dividers -->
+  <line x1="442" y1="90" x2="442" y2="355" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="130" y1="222" x2="755" y2="222" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- axes -->
+  <line x1="130" y1="355" x2="748" y2="355" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 748 350 L 758 355 L 748 360 Z" fill="#475569"/>
+  <line x1="130" y1="355" x2="130" y2="95" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 125 95 L 130 85 L 135 95 Z" fill="#475569"/>
+  <text x="442" y="380" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">未来模型接管程度：低 → 高</text>
+  <text x="106" y="222" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" transform="rotate(-90 106 222)">上下文沉淀：低 → 高</text>
+
+  <!-- Q2 top-left: 现在就亲手做 -->
+  <text x="286" y="130" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">现在就亲手做</text>
+  <text x="286" y="152" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">领域理解 · 数据与上下文</text>
+  <text x="286" y="170" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">品味训练 · 信任关系 · 健康</text>
+
+  <!-- Q1 top-right: 委托但不放手 -->
+  <text x="598" y="130" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">委托但不放手</text>
+  <text x="598" y="152" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">用现有模型做，人盯住每一步</text>
+  <text x="598" y="170" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">沉淀的是验收与判断力</text>
+
+  <!-- Q3 bottom-left: 干脆别做 -->
+  <text x="286" y="262" text-anchor="middle" fill="#f87171" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">干脆别做</text>
+  <text x="286" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">既不沉淀理解，模型也不接管</text>
+  <text x="286" y="302" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">多数「伪紧急」属于这一类</text>
+
+  <!-- Q4 bottom-right: 放心推迟 -->
+  <text x="598" y="262" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">放心推迟（Tech Credit）</text>
+  <text x="598" y="284" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">样板代码 · 胶水脚本 · 格式转换</text>
+  <text x="598" y="302" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">「现在难、未来易」的功能</text>
+</svg>
