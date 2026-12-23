@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="bg78a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="400" rx="12" fill="url(#bg78a)"/>
+  <text x="400" y="34" text-anchor="middle" fill="#e2e8f0" font-size="18" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">生成 3D 世界的三条路线：画面、代码，还是 3D 本身？</text>
+  <text x="400" y="56" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">World Labs 的判断：三条路线互补共存，Martel 选择第三条「3D as 3D」</text>
+
+  <!-- Card 1: 3D as frames -->
+  <rect x="24" y="78" width="240" height="296" rx="10" fill="#38bdf8" opacity="0.06"/>
+  <rect x="24" y="78" width="240" height="296" rx="10" fill="none" stroke="#38bdf8" stroke-width="1" opacity="0.35"/>
+  <text x="144" y="102" text-anchor="middle" fill="#38bdf8" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">3D as frames（Atlas）</text>
+  <text x="144" y="122" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">先生成「看到的画面」</text>
+
+  <rect x="40" y="136" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="144" y="158" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">输入图像 / 多视角</text>
+  <text x="144" y="176" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">给定位姿与时间</text>
+
+  <line x1="144" y1="190" x2="144" y2="204" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 139 200 L 144 208 L 149 200 Z" fill="#475569"/>
+
+  <rect x="40" y="208" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="144" y="230" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">自回归扩散</text>
+  <text x="144" y="248" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">逐帧生成带位姿的新视角</text>
+
+  <line x1="144" y1="262" x2="144" y2="276" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 139 272 L 144 280 L 149 272 Z" fill="#475569"/>
+
+  <rect x="40" y="280" width="208" height="76" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="144" y="301" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">聚合点云 / 高斯得到 3D</text>
+  <text x="144" y="320" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">优势：图像视频数据丰富</text>
+  <text x="144" y="338" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">短板：长序列一致性、遮挡区</text>
+
+  <!-- Card 2: 3D as code -->
+  <rect x="280" y="78" width="240" height="296" rx="10" fill="#fbbf24" opacity="0.06"/>
+  <rect x="280" y="78" width="240" height="296" rx="10" fill="none" stroke="#fbbf24" stroke-width="1" opacity="0.35"/>
+  <text x="400" y="102" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">3D as code（Agentic）</text>
+  <text x="400" y="122" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">让大模型写「搭建程序」</text>
+
+  <rect x="296" y="136" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="158" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">LLM 规划与调用工具</text>
+  <text x="400" y="176" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">程序化建模 / 现成资产</text>
+
+  <line x1="400" y1="190" x2="400" y2="204" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 395 200 L 400 208 L 405 200 Z" fill="#475569"/>
+
+  <rect x="296" y="208" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="230" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">基元 + 参数 + 重复</text>
+  <text x="400" y="248" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">改一个参数调整整排窗户</text>
+
+  <line x1="400" y1="262" x2="400" y2="276" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 395 272 L 400 280 L 405 272 Z" fill="#475569"/>
+
+  <rect x="296" y="280" width="208" height="76" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="400" y="301" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">结构清晰、可编辑、可迭代</text>
+  <text x="400" y="320" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">优势：表达紧凑，适合智能体</text>
+  <text x="400" y="338" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">短板：树叶、草地等难参数化</text>
+
+  <!-- Card 3: 3D as 3D -->
+  <rect x="536" y="78" width="240" height="296" rx="10" fill="#4ade80" opacity="0.07"/>
+  <rect x="536" y="78" width="240" height="296" rx="10" fill="none" stroke="#4ade80" stroke-width="1.2" opacity="0.55"/>
+  <text x="656" y="102" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">3D as 3D（Martel）</text>
+  <text x="656" y="122" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">直接生成显式 3D 几何</text>
+
+  <rect x="552" y="136" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="656" y="158" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">单张图像 / 俯视地图</text>
+  <text x="656" y="176" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">可选其一或同时输入</text>
+
+  <line x1="656" y1="190" x2="656" y2="204" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 651 200 L 656 208 L 661 200 Z" fill="#475569"/>
+
+  <rect x="552" y="208" width="208" height="54" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="656" y="230" text-anchor="middle" fill="#e2e8f0" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">体素布局 → 细节 → 外观</text>
+  <text x="656" y="248" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">所有视角渲染自同一场景</text>
+
+  <line x1="656" y1="262" x2="656" y2="276" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 651 272 L 656 280 L 661 272 Z" fill="#475569"/>
+
+  <rect x="552" y="280" width="208" height="76" rx="7" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="656" y="301" text-anchor="middle" fill="#cbd5e1" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">3D 高斯或网格 + PBR</text>
+  <text x="656" y="320" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">优势：持久性由构造保证，可编辑</text>
+  <text x="656" y="338" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">短板：3D 数据稀缺，计算昂贵</text>
+</svg>
